@@ -4,6 +4,7 @@ plugins {
 }
 
 android {
+    namespace 'com.haxouss.trial'
     compileSdk 33
     defaultConfig {
         applicationId "com.haxouss.trial"
